@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-28T14:31:07",
+ "generado": "2026-12-28T14:40:20",
  "carpeta": "evidencias",
- "commit": "c43412652f0c21bd9495e2883921c15915a0c8c6",
- "n_archivos": 35,
+ "commit": "5d3b5c3ea7590a2fb1b0af35609a1a08e70c8b85",
+ "n_archivos": 36,
  "faltantes_por_bloque": {},
  "valido": true,
  "archivos": [
@@ -167,6 +167,12 @@
    "bytes": 2315,
    "sha256": "5f399bcf37d7c3fa2655fe31df673ce2e6fb7d0bb2d764fe68f67853acf21604",
    "modificado": "2026-12-28T14:14:36"
+  },
+  {
+   "archivo": "B8_captura_instrucciones_autores.png",
+   "bytes": 96176,
+   "sha256": "01c707f6e0b3ee40541b424a4adafd73e5c8f2ee8a30bc8e76f74b33cffc9141",
+   "modificado": "2026-12-28T14:40:20"
   },
   {
    "archivo": "B8_declaracion_IA.md",
