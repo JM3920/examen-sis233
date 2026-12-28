@@ -1,0 +1,153 @@
+{
+ "fecha": "2026-12-21T00:41:08",
+ "resultados": {
+  "Deng2022": {
+   "doi": "10.1109/TPAMI.2021.3087709",
+   "titulo": "ArcFace: Additive Angular Margin Loss for Deep Face Recognition",
+   "anio": 2022,
+   "revista": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "tipo": "journal-article",
+   "autores": "Deng, Jiankang; Guo, Jia; Yang, Jing; Xue, Niannan",
+   "url": "https://doi.org/10.1109/tpami.2021.3087709"
+  },
+  "Surantha2024": {
+   "doi": "10.1016/j.iot.2024.101089",
+   "titulo": "Lightweight face recognition-based portable attendance system with liveness detection",
+   "anio": 2024,
+   "revista": "Internet of Things",
+   "tipo": "journal-article",
+   "autores": "Surantha, Nico; Sugijakko, Boy",
+   "url": "https://doi.org/10.1016/j.iot.2024.101089"
+  },
+  "Ismail2022": {
+   "doi": "10.3837/tiis.2022.02.008",
+   "titulo": "Web-based University Classroom Attendance System Based on Deep Learning Face Recognition",
+   "anio": 2022,
+   "revista": "KSII Transactions on Internet and Information Systems",
+   "tipo": "journal-article",
+   "autores": "",
+   "url": "https://doi.org/10.3837/tiis.2022.02.008"
+  },
+  "Warman2023": {
+   "doi": "10.28919/cmbn/7872",
+   "titulo": "Face recognition for smart attendance system using deep learning",
+   "anio": 2023,
+   "revista": "Communications in Mathematical Biology and Neuroscience",
+   "tipo": "journal-article",
+   "autores": "",
+   "url": "https://doi.org/10.28919/cmbn/7872"
+  },
+  "Zhalgas2025": {
+   "doi": "10.3390/app15179390",
+   "titulo": "Robust Face Recognition Under Challenging Conditions: A Comprehensive Review of Deep Learning Methods and Challenges",
+   "anio": 2025,
+   "revista": "Applied Sciences",
+   "tipo": "journal-article",
+   "autores": "Zhalgas, Aidana; Amirgaliyev, Beibut; Sovet, Adil",
+   "url": "https://doi.org/10.3390/app15179390"
+  },
+  "Tsai2023": {
+   "doi": "10.3390/s23062901",
+   "titulo": "Joint Masked Face Recognition and Temperature Measurement System Using Convolutional Neural Networks",
+   "anio": 2023,
+   "revista": "Sensors",
+   "tipo": "journal-article",
+   "autores": "Tsai, Tsung-Han; Lu, Ji-Xiu; Chou, Xuan-Yu; Wang, Chieng-Yang",
+   "url": "https://doi.org/10.3390/s23062901"
+  },
+  "AlNayyef2024": {
+   "doi": "10.29304/jqcsm.2024.16.11435",
+   "titulo": "Advancing Attendance: A Facial Recognition System Empowered by Deep Learning Techniques",
+   "anio": 2024,
+   "revista": "Journal of Al-Qadisiyah for Computer Science and Mathematics",
+   "tipo": "journal-article",
+   "autores": "Al-Nayyef, Huda",
+   "url": "https://doi.org/10.29304/jqcsm.2024.16.11435"
+  },
+  "Gomes2020": {
+   "doi": "10.1051/itmconf/20203202001",
+   "titulo": "Class Attendance Management System using Facial Recognition",
+   "anio": 2020,
+   "revista": "ITM Web of Conferences",
+   "tipo": "journal-article",
+   "autores": "Gomes, Clyde; Chanchal, Sagar; Desai, Tanmay; Jadhav, Dipti",
+   "url": "https://doi.org/10.1051/itmconf/20203202001"
+  },
+  "Wu2023": {
+   "doi": "10.1007/s11633-023-0426-7",
+   "error": "HTTP Error 404: Not Found"
+  },
+  "Schroer2021": {
+   "doi": "10.1016/j.procs.2021.01.199",
+   "titulo": "A Systematic Literature Review on Applying CRISP-DM Process Model",
+   "anio": 2021,
+   "revista": "Procedia Computer Science",
+   "tipo": "journal-article",
+   "autores": "Schröer, Christoph; Kruse, Felix; Gómez, Jorge Marx",
+   "url": "https://doi.org/10.1016/j.procs.2021.01.199"
+  },
+  "Ahonen2006": {
+   "doi": "10.1109/TPAMI.2006.244",
+   "titulo": "Face Description with Local Binary Patterns: Application to Face Recognition",
+   "anio": 2006,
+   "revista": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "tipo": "journal-article",
+   "autores": "Ahonen, T.; Hadid, A.; Pietikainen, M.",
+   "url": "https://doi.org/10.1109/tpami.2006.244"
+  },
+  "Wilcoxon1945": {
+   "doi": "10.2307/3001968",
+   "titulo": "Individual Comparisons by Ranking Methods",
+   "anio": 1945,
+   "revista": "Biometrics Bulletin",
+   "tipo": "journal-article",
+   "autores": "Wilcoxon, Frank",
+   "url": "https://doi.org/10.2307/3001968"
+  },
+  "Wilkinson2016": {
+   "doi": "10.1038/sdata.2016.18",
+   "titulo": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "anio": 2016,
+   "revista": "Scientific Data",
+   "tipo": "journal-article",
+   "autores": "Wilkinson, Mark D.; Dumontier, Michel; Aalbersberg, IJsbrand Jan; Appleton, Gabrielle",
+   "url": "https://doi.org/10.1038/sdata.2016.18"
+  },
+  "Wickham2014": {
+   "doi": "10.18637/jss.v059.i10",
+   "titulo": "Tidy Data",
+   "anio": 2014,
+   "revista": "Journal of Statistical Software",
+   "tipo": "journal-article",
+   "autores": "Wickham, Hadley",
+   "url": "https://doi.org/10.18637/jss.v059.i10"
+  },
+  "Belhumeur1997": {
+   "doi": "10.1109/34.598228",
+   "titulo": "Eigenfaces vs. Fisherfaces: recognition using class specific linear projection",
+   "anio": 1997,
+   "revista": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "tipo": "journal-article",
+   "autores": "Belhumeur, P.N.; Hespanha, J.P.; Kriegman, D.J.",
+   "url": "https://doi.org/10.1109/34.598228"
+  },
+  "Turk1991": {
+   "doi": "10.1162/jocn.1991.3.1.71",
+   "titulo": "Eigenfaces for Recognition",
+   "anio": 1991,
+   "revista": "Journal of Cognitive Neuroscience",
+   "tipo": "journal-article",
+   "autores": "Turk, Matthew; Pentland, Alex",
+   "url": "https://doi.org/10.1162/jocn.1991.3.1.71"
+  },
+  "Ravipati2025": {
+   "doi": "10.1051/itmconf/20257401012",
+   "titulo": "Enhanced Attendance Management of Face Recognition Using Machine Learning",
+   "anio": 2025,
+   "revista": "ITM Web of Conferences",
+   "tipo": "journal-article",
+   "autores": "Ravipati, Sowmya.; Modem, Lasya.; Yellinedi, Sahith.; Namburi, Tejeswara Rao.",
+   "url": "https://doi.org/10.1051/itmconf/20257401012"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+﻿archivo,nombre,descripcion,tipo,unidad,valores_permitidos,codigo_de_faltante
+datos/procesados/imagenes_tidy.csv,img_id,Identificador de la imagen dentro de la corrida (orden de extracción),entero,—,0 a 3022,"ninguno (0 faltantes en esta corrida); si faltara, columna vacía"
+datos/procesados/imagenes_tidy.csv,archivo,Nombre del JPG original en datos/crudos/lfw_funneled/<persona>/,texto,—,único por imagen,no aplica
+datos/procesados/imagenes_tidy.csv,persona,"Persona de la imagen (carpeta LFW, con guiones bajos cambiados por espacios)",texto,—,62 valores,no aplica
+datos/procesados/imagenes_tidy.csv,estado,Resultado de la detección de rostro,categórica,—,ok | sin_rostro (en esta corrida solo aparece ok),no aplica
+datos/procesados/imagenes_tidy.csv,n_caras,"Rostros detectados por YuNet en la imagen (puntaje ≥ 0,6)",entero,rostros,1 a 5 (observado 1–2),0 si estado=sin_rostro
+datos/procesados/imagenes_tidy.csv,score_deteccion,Confianza del detector para el rostro elegido,decimal,probabilidad,"0 a 1 (observado 0,871–0,955)",vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,caja_ancho_px,Ancho de la caja del rostro elegido,decimal,píxeles,"> 0 (observado 46,6–165,0)",vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,caja_alto_px,Alto de la caja del rostro elegido,decimal,píxeles,> 0,vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,elegida_es_maxconf,1 si el rostro elegido (el más central) también es el de mayor confianza,binaria,—,0 | 1,vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,brillo_recorte,Brillo medio del recorte alineado de 112×112 (escala de grises),decimal,niveles de gris,"0 a 255 (observado 48,6–189,2)",vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,t_deteccion_ms,Tiempo de detección con YuNet en CPU,decimal,milisegundos,> 0,vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,t_embedding_ms,Tiempo de cálculo del vector con ArcFace en CPU,decimal,milisegundos,> 0,vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,t_total_ms,Suma de detección y vector (derivada),decimal,milisegundos,"> 0 (observado 81,7–516,8)",vacío si no hay rostro
+datos/procesados/imagenes_tidy.csv,m_sin_rostro,Marca E2: no se detectó rostro,binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,m_multi_rostro,Marca M1: más de un rostro detectado,binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,m_elegido_no_maxconf,Marca M2: el rostro central no es el de mayor confianza,binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,m_brillo_atipico,"Marca M3: brillo fuera de Tukey 1,5·RIC",binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,m_caja_atipica,"Marca M4: ancho de caja fuera de Tukey 1,5·RIC",binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,m_tiempo_atipico,Marca M5: tiempo fuera de Tukey 3·RIC (solo se usa para el análisis de tiempos),binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,excluir_evaluacion,1 si la imagen se excluye de la evaluación principal (solo E2: sin vector),binaria,—,0 | 1,no aplica
+datos/procesados/imagenes_tidy.csv,excluir_sensibilidad,1 si la imagen se excluye solo en el escenario S2 (marcas M1–M4),binaria,—,0 | 1 (312 imágenes con 1),no aplica
+datos/procesados/intentos_tidy.csv,seed,Número del sorteo (semilla de la repetición),entero,—,0 a 29,no aplica
+datos/procesados/intentos_tidy.csv,intento_id,Número de intento dentro del sorteo,entero,—,≥ 1,no aplica
+datos/procesados/intentos_tidy.csv,tipo_prueba,Si el intento es de un trabajador inscrito o de un impostor,categórica,—,real | impostor,no aplica
+datos/procesados/intentos_tidy.csv,id_verdadero,Identificador anónimo del inscrito verdadero en ese sorteo (U01–U11 se reasignan en cada sorteo),categórica,—,U01–U11 | EXT (impostor externo),no aplica
+datos/procesados/intentos_tidy.csv,id_predicho,Identidad que devolvió el sistema,categórica,—,U01–U11 | NO_ENCONTRADO,no aplica
+datos/procesados/intentos_tidy.csv,distancia_coseno,Distancia coseno entre el vector de prueba y la galería (1 − similitud),decimal,adimensional,0 a 2,no aplica
+datos/procesados/intentos_tidy.csv,umbral_distancia,Umbral calibrado en validación (FAR ≤ 1 %) expresado como distancia,decimal,adimensional,0 a 2,no aplica
+datos/procesados/intentos_tidy.csv,decision,Decisión del sistema,categórica,—,aceptado | rechazado,no aplica
+datos/procesados/intentos_tidy.csv,brillo_recorte,Brillo del recorte de la imagen de prueba,decimal,niveles de gris,0–255,vacío si no hay dato
+datos/procesados/intentos_tidy.csv,similitud_coseno,1 − distancia_coseno (derivada),decimal,adimensional,−1 a 1,no aplica
+datos/procesados/intentos_tidy.csv,umbral_similitud,1 − umbral_distancia (derivada),decimal,adimensional,−1 a 1,no aplica
+datos/procesados/rendimiento_largo.csv,metodo,Método de reconocimiento,categórica,—,ArcFace ResNet50 (preentrenado) | LBPH (LBP 8x8) | Eigenfaces (PCA) | Fisherfaces (PCA + LDA),no aplica
+datos/procesados/rendimiento_largo.csv,regla,Regla de decisión elegida para el método (promedio de galería o vecino más cercano),categórica,—,promedio | vecino,no aplica
+datos/procesados/rendimiento_largo.csv,seed,Número del sorteo,entero,—,0 a 29,no aplica
+datos/procesados/rendimiento_largo.csv,metrica,Nombre de la métrica,categórica,—,"umbral, VP, FN, FP, VN, accuracy, precision, recall, f1, FAR, FRR, MIR, rank1",no aplica
+datos/procesados/rendimiento_largo.csv,valor,Valor de la métrica en ese sorteo,decimal,según métrica: conteos o proporción 0–1; umbral adimensional,≥ 0,vacío si no se pudo calcular (p. ej. precisión sin positivos)
+datos/crudos/lfw_funneled/,(archivo JPG),"Imagen original 250×250 de LFW «funneled» (Huang et al., 2007), sin modificar",imagen,píxeles,3 023 archivos de 62 personas con ≥ 20 imágenes,no aplica
+evidencias/B4_resultados_brutos.csv,metodo,Método de reconocimiento evaluado,categórica,—,ArcFace ResNet50 (preentrenado) | LBPH (LBP 8x8) | Eigenfaces (PCA) | Fisherfaces (PCA + LDA),no aplica
+evidencias/B4_resultados_brutos.csv,regla,Regla de decisión elegida (promedio de la galería o vecino más cercano),categórica,—,promedio | vecino,no aplica
+evidencias/B4_resultados_brutos.csv,seed,Semilla del sorteo,entero,—,0 a 29,no aplica
+evidencias/B4_resultados_brutos.csv,umbral,Umbral calibrado en validación (FAR ≤ 1 %) sobre el puntaje de similitud de cada método,decimal,adimensional,"ArcFace: coseno −1 a 1 (observado 0,17–0,30). Clásicos con distancia chi² o euclídea: distancia con signo negativo (valores < 0)",no aplica
+evidencias/B4_resultados_brutos.csv,VP,Verdaderos positivos: inscritos aceptados con su identidad,entero,intentos,≥ 0,no aplica
+evidencias/B4_resultados_brutos.csv,FN,Falsos negativos: inscritos rechazados o confundidos con otro,entero,intentos,≥ 0,no aplica
+evidencias/B4_resultados_brutos.csv,FP,Falsos positivos: impostores aceptados,entero,intentos,≥ 0,no aplica
+evidencias/B4_resultados_brutos.csv,VN,Verdaderos negativos: impostores rechazados,entero,intentos,≥ 0,no aplica
+evidencias/B4_resultados_brutos.csv,accuracy,(VP + VN) / total de intentos,decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,precision,VP / (VP + FP),decimal,proporción,0 a 1,vacío si VP + FP = 0
+evidencias/B4_resultados_brutos.csv,recall,VP / (VP + FN),decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,f1,Media armónica de precisión y recall,decimal,proporción,0 a 1,vacío si precisión no definida
+evidencias/B4_resultados_brutos.csv,FAR,Tasa de falsa aceptación = FP / (FP + VN),decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,FRR,Tasa de falso rechazo = FN / (FN + VP),decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,MIR,Tasa de identificación errónea: inscritos aceptados pero con otra identidad,decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,rank1,Proporción de intentos genuinos cuya identidad más parecida es la correcta (sin umbral),decimal,proporción,0 a 1,no aplica
+evidencias/B4_resultados_brutos.csv,fecha_ejecucion,Fecha y hora en que se ejecutó el experimento (se agrega al copiar),fecha-hora ISO 8601,—,texto,no aplica
+evidencias/B4_resultados_brutos.csv,commit,Identificador completo del commit de Git con el que se ejecutó,texto,—,40 caracteres hexadecimales,no aplica

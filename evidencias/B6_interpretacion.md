@@ -1,0 +1,9 @@
+# B6 · Interpretación de las figuras
+
+## Figura 1 — `B6_fig1.png` (F1 por método, 30 sorteos, con IC 95 % bootstrap)
+**Observado.** El F1 medio de ArcFace es 98,3 % (de 94,1 % a 100 % según el sorteo). Los clásicos quedan muy por debajo: LBPH 17,3 %, Eigenfaces 8,6 %, Fisherfaces 1,7 %. Las nubes de puntos de ArcFace y de cualquier clásico no se tocan, y los intervalos de confianza son estrechos (por ejemplo, la diferencia ArcFace − LBPH en F1 tiene mediana 81,6 puntos con IC 78,9 a 83,9).
+**Inferido (con cautela).** Bajo este protocolo (5 fotos de galería, umbral con FAR ≤ 1 % en validación), el modelo profundo preentrenado es mucho mejor que los clásicos para reconocer personas de LFW. No se infiere que los clásicos sean malos en general: se probaron con configuración fija y pocas fotos de entrenamiento. Los 30 puntos de cada método vienen de las mismas imágenes, de modo que el IC refleja la variación de los sorteos y no la incertidumbre sobre personas nuevas.
+
+## Figura 2 — `B6_fig2.png` (distribución de similitudes de inscritos e impostores)
+**Observado.** Las similitudes de los inscritos se concentran en torno a 0,78 (mediana) y las de los impostores en torno a 0,10; el umbral mediano de los sorteos es 0,235 (el valor rotulado en la figura) y varía entre 0,176 y 0,301. El solapamiento es una cola pequeña: 54 de 5 520 intentos genuinos quedaron por debajo del umbral y 132 de 7 800 impostores por encima.
+**Inferido (con cautela).** La separación es grande, por eso casi cualquier umbral razonable funciona; el riesgo está en la cola de impostores, que decide el FAR. Como el umbral se calibra con pocas imágenes de validación, el FAR sobre prueba superó el 1 % en 14 de los 30 sorteos (máximo 7,7 %), así que el objetivo de FAR ≤ 1 % no queda garantizado por esa calibración. No se sabe cuántas de esas colas corresponden a personas parecidas entre sí; no se analizó.

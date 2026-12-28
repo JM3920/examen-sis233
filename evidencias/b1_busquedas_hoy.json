@@ -1,0 +1,96 @@
+{
+ "openalex_1": {
+  "url": "https://api.openalex.org/works?search=%22face+recognition%22+%22deep+learning%22+%22attendance+system%22&filter=from_publication_date%3A2021-01-01%2Ctype%3Aarticle&per-page=5",
+  "count": 2318,
+  "top": [
+   [
+    "DEEP LEARNING-BASED FACE RECOGNITION SYSTEM FOR ATTENDANCE SYSTEM",
+    2021,
+    null
+   ],
+   [
+    "Deep Learning in Face Recognition for Attendance System: An Exploratory Study",
+    2022,
+    "https://doi.org/10.24191/jcrinn.v7i2.288"
+   ],
+   [
+    "Optimizing Attendance System: Integrating Liveness Detection and Deep Learning f",
+    2024,
+    "https://doi.org/10.30595/juita.v12i2.21738"
+   ],
+   [
+    "Face Recognition for Attendance Systems: A Bibliometric Review of Research Trend",
+    2025,
+    "https://doi.org/10.32736/sisfokom.v15i01.2529"
+   ],
+   [
+    "Face Recognition Based Attendance System",
+    2023,
+    "https://doi.org/10.48175/ijarsct-9225"
+   ]
+  ]
+ },
+ "openalex_2": {
+  "url": "https://api.openalex.org/works?search=%28%22face+recognition%22+OR+%22facial+recognition%22%29+AND+%28%22deep+learning%22%29+AND+%28%22attendance+system%22+OR+%22attendance+management%22%29&filter=from_publication_date%3A2021-01-01%2Ctype%3Aarticle&per-page=5",
+  "count": 2681,
+  "top": [
+   [
+    "Automated Attendance System Using Face Recognition",
+    2023,
+    "https://doi.org/10.56726/irjmets46817"
+   ],
+   [
+    "A Deep Learning-Based Face Recognition Attendance System",
+    2026,
+    "https://doi.org/10.22214/ijraset.2026.79339"
+   ],
+   [
+    "Optimizing Attendance System: Integrating Liveness Detection and Deep Learning f",
+    2024,
+    "https://doi.org/10.30595/juita.v12i2.21738"
+   ],
+   [
+    "Face Recognition Smart Attendance System",
+    2026,
+    "https://doi.org/10.65521/oaijse.v9i1s.3698"
+   ],
+   [
+    "Face Recognition for Attendance Systems: A Bibliometric Review of Research Trend",
+    2025,
+    "https://doi.org/10.32736/sisfokom.v15i01.2529"
+   ]
+  ]
+ },
+ "crossref": {
+  "url": "https://api.crossref.org/works?query.bibliographic=face+recognition+deep+learning+attendance+system&filter=from-pub-date%3A2021-01-01%2Ctype%3Ajournal-article&rows=5",
+  "count": 2068139,
+  "top": [
+   [
+    "Face recognition for smart attendance system using deep learning",
+    2023,
+    "10.28919/cmbn/7872"
+   ],
+   [
+    "ATTENDANCE SYSTEM BY FACE RECOGNITION USING DEEP LEARNING",
+    2024,
+    "10.56726/irjmets48994"
+   ],
+   [
+    "Real Time Attendance System With Face Recognition Using Deep Learning Methods (C",
+    2024,
+    "10.47750/qas/25.202.10"
+   ],
+   [
+    "Face Recognition Attendance System: A Deep Learning Approach For Efficient Monit",
+    2023,
+    "10.56726/irjmets40480"
+   ],
+   [
+    "Web-based University Classroom Attendance System Based on Deep Learning Face Rec",
+    2022,
+    "10.3837/tiis.2022.02.008"
+   ]
+  ]
+ },
+ "fecha": "2026-12-21T00:45:39"
+}

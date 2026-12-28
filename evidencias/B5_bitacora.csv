@@ -1,0 +1,15 @@
+paso,fecha_hora,accion,entrada,salida,filas_antes,filas_despues,justificacion
+1,2026-12-21T01:33:17,Lectura del registro de extracción (una fila por imagen cruda),resultados/extraccion_log.csv,memoria,3023,3023,Fuente única de las variables por imagen; el dato crudo (JPG) no se modifica.
+2,2026-12-21T01:33:17,Comprobación de duplicados por nombre de archivo,archivo,memoria,3023,3023,0 duplicados; los nombres LFW son únicos por persona e índice.
+3,2026-12-21T01:33:17,"Formato tidy: una fila por imagen, una columna por variable, tipos numéricos",extraccion_log.csv,imagenes_tidy.csv,3023,3023,"Cada variable es una columna y cada observación (imagen) una fila (Wickham, 2014)."
+4,2026-12-21T01:33:17,Marca (no se borra): sin rostro detectado (E2),imagenes_tidy.csv,m_sin_rostro,3023,3023,0 imágenes marcadas. Criterio fijado antes del análisis.
+4,2026-12-21T01:33:17,Marca (no se borra): más de un rostro detectado,imagenes_tidy.csv,m_multi_rostro,3023,3023,106 imágenes marcadas. Criterio fijado antes del análisis.
+4,2026-12-21T01:33:17,Marca (no se borra): rostro central distinto del de mayor confianza,imagenes_tidy.csv,m_elegido_no_maxconf,3023,3023,25 imágenes marcadas. Criterio fijado antes del análisis.
+4,2026-12-21T01:33:17,Marca (no se borra): brillo del recorte atípico (Tukey 1.5 IQR),imagenes_tidy.csv,m_brillo_atipico,3023,3023,25 imágenes marcadas; límites 65.3 a 175.8. Criterio fijado antes del análisis.
+4,2026-12-21T01:33:17,Marca (no se borra): ancho de caja atípico (Tukey 1.5 IQR),imagenes_tidy.csv,m_caja_atipica,3023,3023,193 imágenes marcadas; límites 82.0 a 108.4. Criterio fijado antes del análisis.
+4,2026-12-21T01:33:17,Marca (no se borra): tiempo de cómputo atípico (Tukey 3 IQR),imagenes_tidy.csv,m_tiempo_atipico,3023,3023,94 imágenes marcadas; límites 92.2 a 127.9. Criterio fijado antes del análisis.
+5,2026-12-21T01:33:17,Exclusión para la evaluación principal,excluir_evaluacion,imagenes_tidy.csv,3023,3023,Solo se excluye lo que no tiene vector (E2).
+6,2026-12-21T01:33:17,Marca de exclusión para el análisis de sensibilidad S2,excluir_sensibilidad,imagenes_tidy.csv,3023,2711,"Se retiran, solo en S2, las imágenes con marcas de calidad o de ambigüedad de rostro (M1-M4)."
+7,2026-12-21T01:33:17,Control de personas elegibles,persona,-,62,62,Todas las personas conservadas tienen >= 20 imágenes (E1).
+8,2026-12-21T01:33:17,Formato largo del rendimiento por sorteo,resultados/benchmark_por_sorteo.csv,rendimiento_largo.csv,120,1560,"Una fila por método, sorteo y métrica."
+9,2026-12-21T01:33:17,Registro de intentos en formato tidy con la similitud (1 − distancia),resultados/log_intentos_todos.csv,intentos_tidy.csv,13320,13320,"Una fila por intento; se conservan todos los intentos, también los rechazados (regla del protocolo de la Semana 4)."

@@ -1,0 +1,220 @@
+{
+ "generado": "2026-12-23T15:33:03",
+ "carpeta": "evidencias",
+ "commit": "9a0cc3c2cf233e79abc68172bd82d508b34a71d9",
+ "n_archivos": 35,
+ "faltantes_por_bloque": {},
+ "valido": true,
+ "archivos": [
+  {
+   "archivo": "B1_bitacora_busqueda.md",
+   "bytes": 3258,
+   "sha256": "694795480a341c6f16930ffc6f20a572e065213b4099781984b6e4337c47906b",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B1_estado_del_arte.md",
+   "bytes": 1832,
+   "sha256": "886c68a24fe01fde8ba23caab7b5c388cc85f28c2e4b126fbba65ae4bad11e82",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B1_matriz_antecedentes.csv",
+   "bytes": 5988,
+   "sha256": "c832b92ffa9a9ea2a6280bb0512e7ecc65540ed9420b564cf0902b623e9258de",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B1_verificacion.png",
+   "bytes": 346737,
+   "sha256": "cf8e7574dbf21729eb8c7de213a854137bd0740fc7c344b1a5d89fec3ccc143f",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B2_diccionario_datos.csv",
+   "bytes": 8477,
+   "sha256": "056b272cf994ba2e599dd5b6b8f2de0442d3d26b594a3fdb0bed878da5e347da",
+   "modificado": "2026-12-23T15:32:39"
+  },
+  {
+   "archivo": "B2_ficha_FAIR.md",
+   "bytes": 2324,
+   "sha256": "e3fdad8e67929175ae30d86c8c22f8f9c920ebbfd501eed9150eddaeddeda780",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B2_validez_confiabilidad.md",
+   "bytes": 2936,
+   "sha256": "3270ad04054b38d3df456f9fb0b447dabb3200726f5c6f4e078d27b0c37ef095",
+   "modificado": "2026-12-21T01:50:27"
+  },
+  {
+   "archivo": "B3_ficha_recoleccion.md",
+   "bytes": 925,
+   "sha256": "7b5be4edfba586e0e0be47d4ccf8c440c2889defc99c1637154de5606826c43d",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B3_hashes_crudos.txt",
+   "bytes": 394994,
+   "sha256": "0b39c4c514fc4d661499e4f5aba6e07b87e4acbe6f9dd6bf8c090964fb1ec756",
+   "modificado": "2026-12-21T01:44:59"
+  },
+  {
+   "archivo": "B3_plan_proteccion_datos.md",
+   "bytes": 2130,
+   "sha256": "38752b92bf07cb5c3ff39f25bcd17b5c4dd2858b03c9fe7832383a1d7a9fb83e",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B4_diseno_experimental.md",
+   "bytes": 5267,
+   "sha256": "5ae3a8d00c4551f347c8431cda15974572ef72a406e42f8e1da28b967c50a057",
+   "modificado": "2026-12-21T01:49:43"
+  },
+  {
+   "archivo": "B4_ejecucion.log",
+   "bytes": 12439,
+   "sha256": "5731ef843c70752b10430cf098e5b6f15e6ec3556534b9f6fcd10eb949d671c2",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B4_ejecucion_limpia.md",
+   "bytes": 4444,
+   "sha256": "f85be4db63f130236832de50c4a7ad25e54fc5c35e2fe510a707920c653fd0f0",
+   "modificado": "2026-12-23T15:32:39"
+  },
+  {
+   "archivo": "B4_pip_freeze.txt",
+   "bytes": 397,
+   "sha256": "94a57170cefebc836b2e52b5f0a96e7d98ef6f91ff9950c951d4975559f10839",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B4_resultados_brutos.csv",
+   "bytes": 31020,
+   "sha256": "1074d492969e7977c0a68c7dbc8d04e977e7993ba09762c25de04a87da6c728b",
+   "modificado": "2026-12-21T01:44:59"
+  },
+  {
+   "archivo": "B5_bitacora.csv",
+   "bytes": 2843,
+   "sha256": "9c3c95eab8e2e0d18a756603ba3435fba6fec858a093cac74d07cb11be72026c",
+   "modificado": "2026-12-21T01:33:17"
+  },
+  {
+   "archivo": "B5_datos_procesados.csv",
+   "bytes": 335968,
+   "sha256": "33c4e06fb5d9e3723e5f6611ed473b2042fb6c1da6beece798324c394ff7accc",
+   "modificado": "2026-12-21T01:33:17"
+  },
+  {
+   "archivo": "B5_preparar_analizar.py",
+   "bytes": 15259,
+   "sha256": "94c90a757c16e0f3f49dc62a1629b33a41dea25232382cbf53023e9f2a9c2af4",
+   "modificado": "2026-12-21T01:44:59"
+  },
+  {
+   "archivo": "B5_resultados.csv",
+   "bytes": 4230,
+   "sha256": "afb3fb334b295d663552f60eb6b919e5eeb1483770a97a1c629dc0afa1b75885",
+   "modificado": "2026-12-21T01:44:48"
+  },
+  {
+   "archivo": "B5_sensibilidad.csv",
+   "bytes": 993,
+   "sha256": "82f4608b676441769eecae83b85e8b8a78693bd459037845d0b78bd0cf855509",
+   "modificado": "2026-12-21T01:44:51"
+  },
+  {
+   "archivo": "B6_fig1.png",
+   "bytes": 79837,
+   "sha256": "322e642b3af4e609207b340c00f75f6684f7824122ce6ab44161c62f595cf72a",
+   "modificado": "2026-12-23T15:32:48"
+  },
+  {
+   "archivo": "B6_fig2.png",
+   "bytes": 65807,
+   "sha256": "db5d2e5d2fa4c2b53dac9af58a7c689549c7226466adf71b74e6c10c6771d9ca",
+   "modificado": "2026-12-23T15:32:48"
+  },
+  {
+   "archivo": "B6_generar_figuras.py",
+   "bytes": 5459,
+   "sha256": "cdad78c718c55fa2872b7feac02b4f29b9541e2517e3f6c37b7dbe9a0bcb9be8",
+   "modificado": "2026-12-21T01:44:59"
+  },
+  {
+   "archivo": "B6_interpretacion.md",
+   "bytes": 1933,
+   "sha256": "814ae2906c459286e5deca70c7cefdbdd27aed3a57ed9bd3f6533275afeb2b54",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B6_trazabilidad.csv",
+   "bytes": 1235,
+   "sha256": "b72910c2ac182a1e56acf7f9bd5416969b2802eaaf1a7a806eb6c9c304bcea75",
+   "modificado": "2026-12-23T15:32:48"
+  },
+  {
+   "archivo": "B7_discusion_conclusiones.md",
+   "bytes": 3601,
+   "sha256": "d420c5b9ea902fc7f686f48173e6ab05e8685f2f475e94b91ef8fa01688615a5",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B7_matriz_objetivo_hallazgo.csv",
+   "bytes": 2315,
+   "sha256": "5f399bcf37d7c3fa2655fe31df673ce2e6fb7d0bb2d764fe68f67853acf21604",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B8_declaracion_IA.md",
+   "bytes": 2902,
+   "sha256": "4be5074cca7c13e273e9e8aa30c27b55c01406e8c66343a2a0e7fa326dbb3daa",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B8_metodos.md",
+   "bytes": 1595,
+   "sha256": "a4c8305aaa6c36630bdc995784d106b1bed8c9b805e37158c87136f9e9dfa1ea",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B8_resumen_abstract.md",
+   "bytes": 2907,
+   "sha256": "72ad2759c1f58b73742b4a6a90ccd40a135ad1cc1aabc1e286554589948ba045",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B8_revista_objetivo.md",
+   "bytes": 2682,
+   "sha256": "7fa505d25577fe8c785b6d632523dc66fffc5015c85a9667fef06b931e8013ce",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B9_autoevaluacion_CTA.csv",
+   "bytes": 3918,
+   "sha256": "5ee09bb6fcc61928997ccd4c0a17226794ae12d1a2dbd06f3c72a864582ea0be",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "B9_sustentacion.md",
+   "bytes": 5385,
+   "sha256": "79879b10260c13bc29ccc4e4a2a540c660be6eaa294aff455b5674fe8925466d",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "b1_busquedas_hoy.json",
+   "bytes": 2954,
+   "sha256": "6ebacd4893888dbeb5c3264a8f6c8b7e8055044465e704cb2684db3706983b40",
+   "modificado": "2026-12-21T01:49:44"
+  },
+  {
+   "archivo": "b1_crossref.json",
+   "bytes": 5976,
+   "sha256": "7dd6101abbe526bebad4613a138ccf2aea75f778f764f2269da2ddad9964b717",
+   "modificado": "2026-12-21T01:49:44"
+  }
+ ]
+}

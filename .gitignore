@@ -1,0 +1,11 @@
+modelos/w600k_r50.onnx
+modelos/*.zip
+resultados/
+resultados_S1/
+resultados_S2/
+datos/procesados/
+__pycache__/
+*.pyc
+
+datos/crudos/
+.venv/

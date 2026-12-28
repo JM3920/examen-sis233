@@ -1,0 +1,4 @@
+escenario,descripcion,n_imagenes,f1_arcface_pct,FAR_pct,FAR_ic95,FRR_pct,FRR_ic95,cumple_FAR_1pct,cumple_FRR_5pct,dif_f1_arcface_menos_lbph_pp,dif_ic95,arcface_supera_a_lbph,cambia_la_conclusion
+BASE,Regla del rostro central (principal),3023,98.3294008757422,1.6923076923076894,0.94 a 2.53,0.9846490890097781,0.71 a 1.28,no demostrado (el IC llega a 1 % o más),demostrado (IC superior < 5 %),81.59475851958703,78.9 a 83.9,sí,—
+S1,Regla alternativa: rostro de mayor confianza (la de la corrida inicial),3023,98.01084200639367,1.576923076923074,0.86 a 2.38,1.7438448238098523,1.45 a 2.04,no demostrado (el IC llega a 1 % o más),demostrado (IC superior < 5 %),81.42014984728726,78.8 a 83.8,sí,no
+S2,Se excluyen las imágenes con marcas M1-M4 (solo ArcFace),2711,98.81888821167539,1.4999999999999962,0.90 a 2.17,0.017730496453900665,0.00 a 0.05,no demostrado (el IC llega a 1 % o más),demostrado (IC superior < 5 %),,no recalculado (el benchmark no se re-ejecutó en S2),no evaluado,no

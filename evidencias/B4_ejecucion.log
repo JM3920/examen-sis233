@@ -1,0 +1,243 @@
+
+=== 01_extraer_embeddings.py ===
+[ WARN:0@0.177] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+imágenes: 3023 | personas: 62 | regla de rostro: central
+  500/3023  (detección media 5 ms, embedding medio 109 ms)
+  1000/3023  (detección media 5 ms, embedding medio 108 ms)
+  1500/3023  (detección media 5 ms, embedding medio 107 ms)
+  2000/3023  (detección media 5 ms, embedding medio 107 ms)
+  2500/3023  (detección media 5 ms, embedding medio 106 ms)
+  3000/3023  (detección media 5 ms, embedding medio 106 ms)
+OK: 3023 embeddings de 3023 imágenes (0 sin rostro detectado)
+Tiempo medio CPU: detección 5.3 ms + embedding 106.0 ms por imagen
+--- 380 s
+
+=== 02_evaluar.py ===
+{
+ "accuracy": 0.9859,
+ "precision": 0.9772,
+ "recall": 0.99,
+ "f1": 0.9833,
+ "especificidad": 0.9831,
+ "FAR": 0.0169,
+ "FRR": 0.0098,
+ "MIR": 0.0002,
+ "umbral": 0.2329,
+ "FRR_b0": 0.0129,
+ "FRR_b1": 0.008,
+ "FRR_b2": 0.0069,
+ "FAR_b0": 0.0164,
+ "FAR_b1": 0.0179,
+ "FAR_b2": 0.0168,
+ "AUC": 0.9940933087142326,
+ "EER": 0.009917781493868445,
+ "EER_umbral": 0.23308908939361572,
+ "totales_30_sorteos": {
+  "VP": 5465,
+  "FN": 55,
+  "FP": 132,
+  "VN": 7668,
+  "rechazados": 54,
+  "malidentificados": 1,
+  "n_genuinos": 5520,
+  "n_impostores": 7800
+ },
+ "tiempos_ms_cpu": {
+  "deteccion_media": 5.331568115243267,
+  "embedding_medio": 106.01403969631161,
+  "total_medio": 111.34560781155488,
+  "p95_total": 121.87843020074071
+ },
+ "dataset": {
+  "n_imagenes_con_rostro": 3023,
+  "n_personas": 62
+ }
+}
+--- 5 s
+
+=== 03_benchmark.py ===
+Preparando rostros alineados (YuNet, 112x112)...
+[ WARN:0@7.268] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+Rostros: 3023 | personas: 62 | sorteos: 30
+ArcFace ResNet50 (preentrenado)    acc  98.59  F1  98.33  FAR  1.69  FRR   0.98  Rank-1  99.07  AUC 0.9941    106.0 ms
+(omitido: ArcFace MobileFaceNet; falta w600k_mbf.onnx)
+(omitido: SFace (OpenCV Zoo); falta face_recognition_sface_2021dec.onnx)
+   [Eigenfaces (PCA) · coseno · regla promedio: F1 8.59, AUC 0.5656]
+   [Eigenfaces (PCA) · coseno · regla vecino: F1 6.86, AUC 0.5616]
+   [Eigenfaces (PCA) · euclid · regla promedio: F1 6.92, AUC 0.5471]
+   [Eigenfaces (PCA) · euclid · regla vecino: F1 6.36, AUC 0.5521]
+Eigenfaces (PCA)                   acc  59.24  F1   8.59  FAR  2.23  FRR  94.02  Rank-1  33.84  AUC 0.5656      2.4 ms
+   [Fisherfaces (PCA + LDA) · coseno · regla promedio: F1 1.02, AUC 0.5017]
+   [Fisherfaces (PCA + LDA) · coseno · regla vecino: F1 1.02, AUC 0.5021]
+   [Fisherfaces (PCA + LDA) · euclid · regla promedio: F1 1.63, AUC 0.5191]
+   [Fisherfaces (PCA + LDA) · euclid · regla vecino: F1 1.69, AUC 0.5192]
+Fisherfaces (PCA + LDA)            acc  58.05  F1   1.69  FAR  1.54  FRR  97.35  Rank-1  16.23  AUC 0.5192      1.2 ms
+   [LBPH (LBP 8x8) · chi2 · regla promedio: F1 11.80, AUC 0.6271]
+   [LBPH (LBP 8x8) · chi2 · regla vecino: F1 17.33, AUC 0.6394]
+LBPH (LBP 8x8)                     acc  62.00  F1  17.33  FAR  1.12  FRR  89.47  Rank-1  56.90  AUC 0.6394      1.4 ms
+Listo en 349 s
+--- 357 s
+
+=== 05_preparar_analizar.py ===
+preparado: 3023 imágenes; 312 marcadas para S2
+--- 7 s
+
+=== S1 · 01 ===
+[ WARN:0@0.118] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+imágenes: 3023 | personas: 62 | regla de rostro: maxconf
+  500/3023  (detección media 5 ms, embedding medio 107 ms)
+  1000/3023  (detección media 5 ms, embedding medio 108 ms)
+  1500/3023  (detección media 5 ms, embedding medio 108 ms)
+  2000/3023  (detección media 5 ms, embedding medio 109 ms)
+  2500/3023  (detección media 5 ms, embedding medio 109 ms)
+  3000/3023  (detección media 6 ms, embedding medio 110 ms)
+OK: 3023 embeddings de 3023 imágenes (0 sin rostro detectado)
+Tiempo medio CPU: detección 5.6 ms + embedding 109.7 ms por imagen
+--- 358 s
+
+=== S1 · 02 ===
+{
+ "accuracy": 0.9834,
+ "precision": 0.9784,
+ "recall": 0.9822,
+ "f1": 0.9801,
+ "especificidad": 0.9842,
+ "FAR": 0.0158,
+ "FRR": 0.0174,
+ "MIR": 0.0003,
+ "umbral": 0.2332,
+ "FRR_b0": 0.0317,
+ "FRR_b1": 0.0091,
+ "FRR_b2": 0.0068,
+ "FAR_b0": 0.0152,
+ "FAR_b1": 0.0172,
+ "FAR_b2": 0.0149,
+ "AUC": 0.9894388935340024,
+ "EER": 0.017440078037904126,
+ "EER_umbral": 0.21595120429992676,
+ "totales_30_sorteos": {
+  "VP": 5422,
+  "FN": 98,
+  "FP": 123,
+  "VN": 7677,
+  "rechazados": 96,
+  "malidentificados": 2,
+  "n_genuinos": 5520,
+  "n_impostores": 7800
+ },
+ "tiempos_ms_cpu": {
+  "deteccion_media": 5.579734034404982,
+  "embedding_medio": 109.73061594894581,
+  "total_medio": 115.31034998335079,
+  "p95_total": 127.60877995751798
+ },
+ "dataset": {
+  "n_imagenes_con_rostro": 3023,
+  "n_personas": 62
+ }
+}
+--- 6 s
+
+=== S1 · 03 ===
+Preparando rostros alineados (YuNet, 112x112)...
+[ WARN:0@7.152] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+Rostros: 3023 | personas: 62 | sorteos: 30
+ArcFace ResNet50 (preentrenado)    acc  98.34  F1  98.01  FAR  1.58  FRR   1.74  Rank-1  98.44  AUC 0.9894    109.7 ms
+(omitido: ArcFace MobileFaceNet; falta w600k_mbf.onnx)
+(omitido: SFace (OpenCV Zoo); falta face_recognition_sface_2021dec.onnx)
+   [Eigenfaces (PCA) · coseno · regla promedio: F1 8.57, AUC 0.5650]
+   [Eigenfaces (PCA) · coseno · regla vecino: F1 6.77, AUC 0.5610]
+   [Eigenfaces (PCA) · euclid · regla promedio: F1 6.68, AUC 0.5469]
+   [Eigenfaces (PCA) · euclid · regla vecino: F1 6.19, AUC 0.5521]
+Eigenfaces (PCA)                   acc  59.18  F1   8.57  FAR  2.31  FRR  93.99  Rank-1  33.69  AUC 0.5650      2.3 ms
+   [Fisherfaces (PCA + LDA) · coseno · regla promedio: F1 1.22, AUC 0.5001]
+   [Fisherfaces (PCA + LDA) · coseno · regla vecino: F1 1.31, AUC 0.5002]
+   [Fisherfaces (PCA + LDA) · euclid · regla promedio: F1 1.25, AUC 0.5155]
+   [Fisherfaces (PCA + LDA) · euclid · regla vecino: F1 1.35, AUC 0.5153]
+Fisherfaces (PCA + LDA)            acc  57.93  F1   1.35  FAR  1.62  FRR  98.03  Rank-1  16.64  AUC 0.5153      1.1 ms
+   [LBPH (LBP 8x8) · chi2 · regla promedio: F1 11.35, AUC 0.6236]
+   [LBPH (LBP 8x8) · chi2 · regla vecino: F1 17.03, AUC 0.6374]
+LBPH (LBP 8x8)                     acc  61.91  F1  17.03  FAR  1.13  FRR  89.66  Rank-1  56.35  AUC 0.6374      1.3 ms
+Listo en 303 s
+--- 311 s
+
+=== S2 · 02 ===
+Sensibilidad: se excluyen 312 imágenes marcadas
+{
+ "accuracy": 0.9907,
+ "precision": 0.9772,
+ "recall": 0.9998,
+ "f1": 0.9882,
+ "especificidad": 0.985,
+ "FAR": 0.015,
+ "FRR": 0.0002,
+ "MIR": 0.0,
+ "umbral": 0.2327,
+ "FRR_b0": 0.0005,
+ "FRR_b1": 0.0,
+ "FRR_b2": 0.0,
+ "FAR_b0": 0.0182,
+ "FAR_b1": 0.0151,
+ "FAR_b2": 0.0105,
+ "AUC": 0.9998628482202507,
+ "EER": 0.0002291948272558302,
+ "EER_umbral": 0.31060242652893066,
+ "totales_30_sorteos": {
+  "VP": 4950,
+  "FN": 1,
+  "FP": 117,
+  "VN": 7683,
+  "rechazados": 1,
+  "malidentificados": 0,
+  "n_genuinos": 4951,
+  "n_impostores": 7800
+ },
+ "tiempos_ms_cpu": {
+  "deteccion_media": 5.331568115243267,
+  "embedding_medio": 106.01403969631161,
+  "total_medio": 111.34560781155488,
+  "p95_total": 121.87843020074071
+ },
+ "dataset": {
+  "n_imagenes_con_rostro": 2711,
+  "n_personas": 62
+ }
+}
+--- 6 s
+
+=== 05_preparar_analizar.py ===
+                                                                       analisis  estimacion   ic95_inf   ic95_sup       p_valor  tamano_efecto
+0                         P: ArcFace − LBPH (LBP 8x8), F1 (puntos porcentuales)   81.594759  78.910500  83.883555  1.862645e-09       1.000000
+1                       P: ArcFace − Eigenfaces (PCA), F1 (puntos porcentuales)   90.422669  88.472878  91.939289  1.862645e-09       1.000000
+2                P: ArcFace − Fisherfaces (PCA + LDA), F1 (puntos porcentuales)   96.796342  95.662241  97.909291  1.730037e-06       1.000000
+3                      P: ArcFace − LBPH (LBP 8x8), RANK1 (puntos porcentuales)   41.972820  39.052227  44.798762  1.862645e-09       1.000000
+4                    P: ArcFace − Eigenfaces (PCA), RANK1 (puntos porcentuales)   65.464427  63.079312  67.396738  1.862645e-09       1.000000
+5             P: ArcFace − Fisherfaces (PCA + LDA), RANK1 (puntos porcentuales)   83.263102  81.513514  84.644318  1.862645e-09       1.000000
+6                                          HE3: FAR frente al límite de 1 % (%)    1.692308   0.935897   2.525641  2.981400e-01       0.692308
+7                                          HE3: FRR frente al límite de 5 % (%)    0.984649   0.710889   1.274503  8.472055e-07      -4.015351
+8        HE3: FAR acumulada (FP / impostores), IC exacto de Clopper-Pearson (%)    1.692308   1.417815   2.003695           NaN            NaN
+9  HE3: FRR acumulada (rechazados / genuinos), IC exacto de Clopper-Pearson (%)    0.978261   0.735730   1.274513           NaN            NaN
+                                                                    0                                                                        1                                                         2
+escenario                                                        BASE                                                                       S1                                                        S2
+descripcion                      Regla del rostro central (principal)  Regla alternativa: rostro de mayor confianza (la de la corrida inicial)  Se excluyen las imágenes con marcas M1-M4 (solo ArcFace)
+n_imagenes                                                       3023                                                                     3023                                                      2711
+f1_arcface_pct                                              98.329401                                                                98.010842                                                 98.818888
+FAR_pct                                                      1.692308                                                                 1.576923                                                       1.5
+FAR_ic95                                                  0.94 a 2.53                                                              0.86 a 2.38                                               0.90 a 2.17
+FRR_pct                                                      0.984649                                                                 1.743845                                                   0.01773
+FRR_ic95                                                  0.71 a 1.28                                                              1.45 a 2.04                                               0.00 a 0.05
+cumple_FAR_1pct               no demostrado (el IC llega a 1 % o más)                                  no demostrado (el IC llega a 1 % o más)                   no demostrado (el IC llega a 1 % o más)
+cumple_FRR_5pct                        demostrado (IC superior < 5 %)                                           demostrado (IC superior < 5 %)                            demostrado (IC superior < 5 %)
+dif_f1_arcface_menos_lbph_pp                                81.594759                                                                 81.42015                                                       NaN
+dif_ic95                                                  78.9 a 83.9                                                              78.8 a 83.8      no recalculado (el benchmark no se re-ejecutó en S2)
+arcface_supera_a_lbph                                              sí                                                                       sí                                               no evaluado
+cambia_la_conclusion                                                —                                                                       no                                                        no
+--- 14 s
+
+=== 06_generar_figuras.py ===
+figuras y trazabilidad listas
+--- 5 s
+3023 archivos con huella
+B4_resultados_brutos.csv: 120 filas | commit 6ebbaf72cd | 2026-12-21T01:44:59
+
+Listo.

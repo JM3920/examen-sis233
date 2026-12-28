@@ -1,0 +1,4 @@
+9a0cc3c2cf233e79abc68172bd82d508b34a71d9  23/12/2026 15:32  Trazabilidad: huellas del crudo antes de las figuras; aclaracion del umbral en el diccionario
+2bd8e060557e4236d9f881af8ca5de77598bcf7a  21/12/2026 01:50  Nota sobre diferencias de segundo decimal entre IC bootstrap
+f3ffee5cb79ac6710b0e8de0d98a58babde56a00  21/12/2026 01:49  Evidencias finales B1-B9 (codigo sin cambios respecto de 6ebbaf7)
+6ebbaf72cd2f10d9ace947af8e0e2bd26ecce5a6  21/12/2026 01:20  Evaluacion ArcFace vs clasicos (SIS233): codigo, datos crudos, documentos de evidencia
