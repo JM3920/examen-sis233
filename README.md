@@ -37,7 +37,7 @@ Ningún script escribe en `datos/crudos/`. Comprobación: `python herramientas/h
 - Resultados con LFW, no con los trabajadores de Umachiri. No hay afinamiento de ArcFace (HE2) ni medición de tiempos de registro/reportes (HE1).
 - La regla del rostro se cambió a «central» después de ver una primera corrida; se mide su efecto en S1.
 - Los 30 sorteos remuestrean las mismas imágenes: no son independientes.
-- Sin DOI propio para los datos; no publicado en línea.
+- Sin DOI propio para los datos. Código y evidencias publicados en https://github.com/JM3920/examen-sis233 (sin las fotografías).
 
 ## Sobre esta copia pública
 

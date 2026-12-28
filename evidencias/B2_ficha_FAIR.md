@@ -12,10 +12,10 @@
 | **Procedencia** | LFW funneled, descargado vía scikit-learn y copiado sin cambios; extracción y evaluación con `src/01…03`; preparación con `src/05` (ver `B5_bitacora.csv`) |
 | **Versión** | commit de Git consignado en `B4_resultados_brutos.csv`; librerías fijadas en `requirements.txt` |
 | **Metadatos** | `B2_diccionario_datos.csv` describe cada variable; `README.md` describe la estructura |
-| **Accesibilidad** | Repositorio local entregado en .zip; **no publicado** en línea (pendiente) |
+| **Accesibilidad** | Código y evidencias publicados en https://github.com/JM3920/examen-sis233 (sin las fotografías); entrega completa en .zip |
 
 ## Valoración FAIR
 - **Findable:** parcial (sin DOI; metadatos en el README y el diccionario).
-- **Accessible:** parcial (copia local; las licencias están declaradas; el modelo requiere descarga aparte).
+- **Accessible:** parcial (repositorio público en GitHub, sin las fotografías ni DOI; las licencias están declaradas; el modelo requiere descarga aparte).
 - **Interoperable:** sí (formatos abiertos, columnas con nombre y unidad).
 - **Reusable:** parcial (procedencia y versión sí; licencia de LFW ambigua; los 11 trabajadores reales **no** están en este conjunto, por la Ley 29733).
